@@ -1,7 +1,7 @@
 {
-  "name": "ai-ide",
-  "version": "1.0.0",
-  "description": "AI IDE — Electron Desktop with Monaco Editor",
+  "name": "softicoder",
+  "version": "0.1.0",
+  "description": "SoftiCoder — Desktop coding agent with Monaco Editor",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
@@ -19,9 +19,9 @@
     "electron-builder": "^24.13.3"
   },
   "build": {
-    "appId": "com.ai-ide.desktop",
-    "productName": "AI IDE",
-    "copyright": "AI IDE",
+    "appId": "com.softicoder.desktop",
+    "productName": "SoftiCoder",
+    "copyright": "SoftiCoder",
     "directories": {
       "output": "../dist",
       "buildResources": "resources"
@@ -67,10 +67,10 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "AI IDE"
+      "shortcutName": "SoftiCoder"
     },
     "dmg": {
-      "title": "AI IDE",
+      "title": "SoftiCoder",
       "window": { "width": 540, "height": 380 }
     }
   }

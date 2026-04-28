@@ -1,4 +1,6 @@
-# AI IDE
+# SoftiCoder
+
+> **Work in progress.** The project is under active development. APIs, configuration format, and UI may change between commits. Not recommended for production use yet.
 
 A desktop coding agent that operates autonomously on your local filesystem.
 You describe a task; the agent reads files, writes code, edits, refactors, and iterates until it is done.
