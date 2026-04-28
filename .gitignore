@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+
+# PyInstaller artifacts
+build_tmp/
+*.spec
+
+# Node / Electron
+node_modules/
+electron/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+electron/dist/
+
+# Bundled server binaries (built by build.py)
+electron/resources/server
+electron/resources/server.exe
+
+# App user settings (contains API keys)
+.ai_ide_settings.json
+~/.ai_ide_settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo

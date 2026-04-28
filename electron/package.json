@@ -1,0 +1,77 @@
+{
+  "name": "ai-ide",
+  "version": "1.0.0",
+  "description": "AI IDE — Electron Desktop with Monaco Editor",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build":       "electron-builder --publish never",
+    "build:win":   "electron-builder --win   --publish never",
+    "build:mac":   "electron-builder --mac   --publish never",
+    "build:linux": "electron-builder --linux --publish never"
+  },
+  "dependencies": {
+    "monaco-editor": "^0.47.0",
+    "@fortawesome/fontawesome-free": "^6.5.1"
+  },
+  "devDependencies": {
+    "electron": "^29.1.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.ai-ide.desktop",
+    "productName": "AI IDE",
+    "copyright": "AI IDE",
+    "directories": {
+      "output": "../dist",
+      "buildResources": "resources"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "node_modules/**/*",
+      "!node_modules/electron/dist/**",
+      "!node_modules/electron-builder/**",
+      "!node_modules/.cache/**"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/monaco-editor/**/*",
+      "node_modules/@fortawesome/fontawesome-free/**/*"
+    ],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "resources/icon.ico",
+      "extraResources": [
+        { "from": "resources/server.exe", "to": "server.exe" }
+      ]
+    },
+    "mac": {
+      "target": [{ "target": "dmg", "arch": ["x64", "arm64"] }],
+      "icon": "resources/icon.icns",
+      "extraResources": [
+        { "from": "resources/server", "to": "server" }
+      ]
+    },
+    "linux": {
+      "target": [{ "target": "AppImage", "arch": ["x64"] }],
+      "icon": "resources/icon.png",
+      "extraResources": [
+        { "from": "resources/server", "to": "server" }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AI IDE"
+    },
+    "dmg": {
+      "title": "AI IDE",
+      "window": { "width": 540, "height": 380 }
+    }
+  }
+}
